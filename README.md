@@ -1,88 +1,40 @@
-<div align="center">
+<a href="https://jonathanmangiring.vercel.app">
+  <img src="assets/header.svg" width="100%" alt="Jonathan Mangiring Panggabean, data scientist at Telkom University Surabaya">
+</a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Outfit&size=24&pause=1000&color=333333&center=true&vCenter=true&width=560&lines=Hi+there%2C+I'm+Jonathan+%F0%9F%91%8B;Data+Science+%26+AI+Enthusiast;Turning+Data+into+Decisions;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+<p align="center">
+  <a href="https://jonathanmangiring.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/jonathannmangiring/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://public.tableau.com/app/profile/jonathan.panggabean/vizzes">Tableau Public</a>
+</p>
 
-</div>
+I'm a Data Science undergraduate at Telkom University Surabaya. I build machine learning, deep learning and NLP models, and I care just as much about the step after the model: explaining what the numbers mean and turning them into something people can act on.
 
-### 🧠 About Me
+### Now
 
-I'm **Jonathan Mangiring** (*Nathann*), a Data Science & AI enthusiast who enjoys turning messy data into clear insight. I like exploring datasets, building models, and understanding *why* the numbers say what they say - not just *what* they say.
+- **Research Intern, CIRCLEST:** sentiment and social network analysis of preloved-fashion conversations, for a manuscript targeting a Scopus-indexed journal.
+- **Statistical Agent, Pojok Statistik (BPS × Telkom University Surabaya):** statistical data access and consultation.
+- Presented my scabies classification research at **ICDSG 2026**, the 2nd International Conference on Data Science and Geoinformatics.
 
-* 🔭 Currently working on **Social Network Analysis (SNA) & Aspect-Based Sentiment Analysis (ABSA)** on e-commerce reviews.
-* 📈 Also diving into **quantitative factor research** - momentum & low-volatility strategies on the S&P 500.
-* 💬 Ask me about **Python, NLP, network analysis, or quant finance**.
-* ⚡ Fun fact: I think a clean dataset is more satisfying than a clean desk.
+### Selected work
 
-<div align="center">
-<img src="assets/code-card.svg" width="50%" alt="Data Scientist Code Block"/>
-</div>
+| Project | What I did | Result |
+|---|---|---|
+| [preloved-sna-absa](https://github.com/JonathanMangiring/preloved-sna-absa) | Scraped 8,593 products, 8,879 reviews and 4,176 users from a preloved marketplace; Louvain communities and 4 sentiment classifiers | 507 communities and 236 key opinion leaders identified |
+| [aspect-cooccurrence-network](https://github.com/JonathanMangiring/aspect-cooccurrence-network) | IndoBERT aspect-based sentiment on ~40,600 Tokopedia reviews, checked against real star ratings | Delivery and service carry the most negative sentiment |
+| [sp500-factor-research](https://github.com/JonathanMangiring/sp500-factor-research) | Momentum and low-volatility factors on 503 stocks, 2015–2026: IC analysis, long-short quintiles, trading costs | Caught and fixed a sampling bias that had inflated my own results |
+| [erigo-data-pipeline](https://github.com/JonathanMangiring/erigo-data-pipeline) | Polite scraper and ETL into a normalized SQLite database | 95.5% of products on discount, 43.2% off on average |
+| Scabies classification | Two-stage transfer learning with ResNet50 and MobileNetV2 on 1,725 skin images | MCC 0.7875, recall 0.902; presented at ICDSG 2026 |
+| [E-commerce dashboard](https://public.tableau.com/app/profile/jonathan.panggabean/viz/SSDCWorkbook_17530292297530/Story1) | Tableau data story with 9 visualizations from a multi-table dataset | National finalist, Sebelas Maret Statistics Fair 2025 |
 
-<br/>
+### Toolkit
 
-### 🛠️ Tech Stack
+**Languages:** Python, SQL (MySQL)  
+**Machine learning:** scikit-learn, PyTorch, TensorFlow, Hugging Face (IndoBERT)  
+**Analysis:** pandas, NumPy, Statsmodels, NetworkX  
+**Visualization:** Tableau, Power BI, matplotlib, seaborn, Streamlit  
+**Workflow:** Jupyter, Git
 
-<div align="center">
+<br>
 
-**Languages & Databases**
-<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
-
-<br/><br/>
-
-**Data Science & Machine Learning**
-<br/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-
-<br/><br/>
-
-**Tools & Environment**
-<br/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-
-</div>
-
-<br/>
-
-### 📌 Featured Projects
-
-<div align="center">
-  <a href="https://github.com/JonathanMangiring/aspect-cooccurrence-network">
-    <img src="assets/project-sna.svg" width="48%" alt="Aspect Co-occurrence Network"/>
-  </a>
-  <a href="https://github.com/JonathanMangiring/sp500-factor-research">
-    <img src="assets/project-quant.svg" width="48%" alt="S&P 500 Factor Research"/>
-  </a>
-</div>
-
-<br/>
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=JonathanMangiring&theme=default&hide_border=true&background=FFFFFF&stroke=2E9EF7&ring=2E9EF7&fire=2E9EF7&currStreakLabel=2E9EF7" width="70%"/>
-</div>
-
-<br/>
-
-### 🤝 Let's Connect
-
-<div align="center">
-  <a href="https://github.com/JonathanMangiring">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/jonathannmangiring/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <sub>✨ Thanks for stopping by - feel free to explore my repositories!</sub>
-</div>
+<p align="center"><sub>Open to data science and analyst internships · Surabaya, Indonesia</sub></p>
