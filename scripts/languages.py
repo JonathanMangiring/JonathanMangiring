@@ -4,6 +4,7 @@ Run from the repo root:  python scripts/languages.py
 """
 import datetime
 import json
+import os
 import urllib.request
 
 USER = "JonathanMangiring"
@@ -24,8 +25,10 @@ FALLBACK = "#75736d"
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "profile-readme-script",
-                                               "Accept": "application/vnd.github+json"})
+    headers = {"User-Agent": "profile-readme-script", "Accept": "application/vnd.github+json"}
+    if os.environ.get("GITHUB_TOKEN"):  # set in GitHub Actions; avoids the 60-requests/hour limit
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req) as r:
         return json.load(r)
 
