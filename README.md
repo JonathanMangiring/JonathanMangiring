@@ -29,6 +29,8 @@ I'm a Data Science undergraduate at Telkom University Surabaya. I build machine 
 
 ### Toolkit
 
+<img src="assets/languages.svg" width="100%" alt="Languages across my public repositories: Jupyter Notebook, Python, HTML and JavaScript">
+
 **Languages:** Python, SQL (MySQL)  
 **Machine learning:** scikit-learn, PyTorch, TensorFlow, Hugging Face (IndoBERT)  
 **Analysis:** pandas, NumPy, Statsmodels, NetworkX  
