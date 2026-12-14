@@ -1,5 +1,5 @@
 <a href="https://jonathanmangiring.vercel.app">
-  <img src="assets/header.svg" width="100%" alt="Jonathan Mangiring Panggabean, data scientist. Hello, world. Halo, dunia.">
+  <img src="assets/header-animated.svg" width="100%" alt="Jonathan Mangiring Panggabean, data scientist. Hello, world. Halo, dunia.">
 </a>
 
 <p align="center">
