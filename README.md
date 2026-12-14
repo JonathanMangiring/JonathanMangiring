@@ -26,7 +26,8 @@ name      Jonathan Mangiring Panggabean
 from      Surabaya, Indonesia
 studies   Data Science @ Telkom Univ.
 now       Research Intern @ CIRCLEST
-          Statistical Agent @ Pojok
+          Lab & logistics staff @ Telkom
+before    Statistical Agent @ Pojok
           Statistik (BPS)
 reviews   40,600+ (read by IndoBERT,
           not by me)
@@ -43,6 +44,8 @@ epoch 2024  PIMTUS finalist
             house prices, R² 0.876
 epoch 2025  SSDC national finalist
             e-commerce dashboard
+epoch 2026  CEO, Pawly Glitch
+            80 blind bags, Rp649k profit
 epoch 2026  ICDSG first author
             scabies model, MCC 0.7875
 epoch 2026  Research Intern, CIRCLEST
@@ -64,7 +67,7 @@ IndoBERT read **40,600+ reviews**, checked against real star ratings. Delivery a
 A polite scraper and ETL into SQLite for a fashion store: **95.5%** of products were discounted, by **43.2%** on average.
 
 **[Can a model spot scabies in a skin photo?](https://jonathanmangiring.vercel.app/#projects)**  
-Two-stage fine-tuning of ResNet50 and MobileNetV2 on 1,725 images: **MCC 0.7875** (a strict score that stays honest on imbalanced data) and recall 0.902. First-author paper at ICDSG 2026.
+Two-stage fine-tuning of ResNet50 and MobileNetV2 on 1,725 images: **MCC 0.7875** (a strict score that stays honest on imbalanced data) and recall 0.902. First-author paper at ICDSG 2026, plus a manuscript for Jurnal Ilmu Komputer dan Informasi (JIKI).
 
 **[Where do Brazilian shoppers spend?](https://public.tableau.com/app/profile/jonathan.panggabean/viz/SSDCWorkbook_17530292297530/Story1)**  
 A Tableau story with 9 charts: São Paulo leads sales and credit cards take **78.34%** of payments. National finalist, SSDC 2025.
