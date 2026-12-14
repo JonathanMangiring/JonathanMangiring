@@ -1,11 +1,20 @@
 <a href="https://jonathanmangiring.vercel.app">
-  <img src="assets/header-animated.svg" width="100%" alt="Jonathan Mangiring Panggabean, data scientist. Hello, world. Halo, dunia.">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://github.com/JonathanMangiring/JonathanMangiring/raw/main/assets/header-narrow.svg">
+    <img src="assets/header-wide.svg" width="100%" alt="Jonathan Mangiring Panggabean, data scientist. Turning data into decisions, teaching models to read Indonesian reviews, and finding who influences whom in a network. Opens the portfolio.">
+  </picture>
 </a>
 
 <p align="center">
-  <a href="https://jonathanmangiring.vercel.app"><b>🌐 Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/jonathannmangiring/">💼 LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://public.tableau.com/app/profile/jonathan.panggabean/vizzes">📊 Tableau Public</a>
+  <b>Open to data science and analyst internships</b> · Surabaya, Indonesia
+</p>
+
+<p align="center">
+  <a href="https://jonathanmangiring.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://jonathanmangiring.vercel.app/assets/cv/CV-Jonathan-Mangiring-Panggabean-EN.pdf">CV&nbsp;(PDF)</a> &nbsp;·&nbsp;
+  <a href="mailto:jojomangiring@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/jonathannmangiring/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://public.tableau.com/app/profile/jonathan.panggabean/vizzes">Tableau&nbsp;Public</a>
 </p>
 
 Hi! I'm **Jonathan**, but everyone calls me **Nathann** 👋. I study Data Science at Telkom University Surabaya, and I like data the most right after the model is trained, when the numbers finally start explaining *why*.
@@ -13,49 +22,67 @@ Hi! I'm **Jonathan**, but everyone calls me **Nathann** 👋. I study Data Scien
 ```text
 >>> nathann.describe()
 
-name              Jonathan Mangiring Panggabean
-based_in          Surabaya, Indonesia
-studying          Data Science @ Telkom University Surabaya
-currently         Research Intern @ CIRCLEST
-                  Statistical Agent @ Pojok Statistik (BPS)
-reviews_analyzed  40,600+        # read by IndoBERT, not by me
-favorite_metric   MCC            # accuracy lies on imbalanced data
-fun_fact          a clean dataset > a clean desk
+name      Jonathan Mangiring Panggabean
+from      Surabaya, Indonesia
+studies   Data Science @ Telkom Univ.
+now       Research Intern @ CIRCLEST
+          Statistical Agent @ Pojok
+          Statistik (BPS)
+reviews   40,600+ (read by IndoBERT,
+          not by me)
+metric    MCC, because accuracy lies
+          on imbalanced data
+fun_fact  clean dataset > clean desk
 dtype: human
 ```
 
-### 📈 Training log
+## Training log
 
 ```text
-epoch 2024 | Finalist, PIMTUS: house price regression      | R^2 = 0.876
-epoch 2025 | National finalist, SSDC: e-commerce dashboard | 9 visualizations
-epoch 2026 | Presenter, ICDSG: scabies classification      | MCC = 0.7875
-epoch 2026 | Research Intern, CIRCLEST                     | loss still going down...
+epoch 2024  PIMTUS finalist
+            house prices, R² 0.876
+epoch 2025  SSDC national finalist
+            e-commerce dashboard
+epoch 2026  ICDSG first author
+            scabies model, MCC 0.7875
+epoch 2026  Research Intern, CIRCLEST
+            loss still going down...
 ```
 
-### 🧪 Things I've built
+## Things I've built
 
-| | Project | The question | What the data said |
-|:-:|---|---|---|
-| 🛍️ | [preloved-sna-absa](https://github.com/JonathanMangiring/preloved-sna-absa) | Who really drives preloved fashion online? | 8,593 products and 8,879 reviews later: **507 communities, 236 key opinion leaders** |
-| 💬 | [aspect-cooccurrence-network](https://github.com/JonathanMangiring/aspect-cooccurrence-network) | What do Tokopedia buyers actually complain about? | IndoBERT on **~40,600 reviews**: delivery and service get the most hate |
-| 📉 | [sp500-factor-research](https://github.com/JonathanMangiring/sp500-factor-research) | Do momentum and low volatility still work on 503 stocks? | Plot twist: I caught a **sampling bias in my own pipeline** and fixed it |
-| 🏷️ | [erigo-data-pipeline](https://github.com/JonathanMangiring/erigo-data-pipeline) | Is everything always on sale? | Pretty much: **95.5%** of products discounted, **43.2%** off on average |
-| 🔬 | Scabies classification | Can a model spot scabies in skin photos? | Two-stage fine-tuning on 1,725 images: **MCC 0.7875, recall 0.902** |
-| 🗺️ | [E-commerce dashboard](https://public.tableau.com/app/profile/jonathan.panggabean/viz/SSDCWorkbook_17530292297530/Story1) | Where do Brazilian shoppers spend? | São Paulo leads, credit cards win with **78.34%** · national finalist |
+**[Who really drives preloved fashion online?](https://github.com/JonathanMangiring/preloved-sna-absa)**  
+I scraped 8,593 products, 8,879 reviews and 4,176 users from a preloved marketplace, then mapped who talks to whom: **507 communities and 236 key opinion leaders**.
 
-### 🧰 My toolbox
+**[What do Tokopedia buyers actually complain about?](https://github.com/JonathanMangiring/aspect-cooccurrence-network)**  
+IndoBERT read **40,600+ reviews**, checked against real star ratings. Delivery and service draw the most negative sentiment.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,anaconda,mysql,sqlite,git,github,vscode&perline=10" alt="Python, PyTorch, TensorFlow, scikit-learn, Anaconda, MySQL, SQLite, Git, GitHub, VS Code">
-</p>
+**[Do classic stock factors still work?](https://github.com/JonathanMangiring/sp500-factor-research)**  
+503 S&P 500 stocks, 2015–2026. Momentum: **no reliable signal**. Low volatility: **reversed**, the risky stocks won. Plot twist: a sampling bias in my own pipeline first made both look great. I caught it and fixed it.
 
-<p align="center"><sub>also in the bag: pandas · NumPy · Statsmodels · NetworkX · Hugging Face · Tableau · Power BI · Streamlit</sub></p>
+**[Is everything always on sale?](https://github.com/JonathanMangiring/erigo-data-pipeline)**  
+A polite scraper and ETL into SQLite for a fashion store: **95.5%** of products were discounted, by **43.2%** on average.
 
-<img src="assets/languages.svg" width="100%" alt="Languages across my public repositories">
+**[Can a model spot scabies in a skin photo?](https://jonathanmangiring.vercel.app/#projects)**  
+Two-stage fine-tuning of ResNet50 and MobileNetV2 on 1,725 images: **MCC 0.7875** (a strict score that stays honest on imbalanced data) and recall 0.902. First-author paper at ICDSG 2026.
+
+**[Where do Brazilian shoppers spend?](https://public.tableau.com/app/profile/jonathan.panggabean/viz/SSDCWorkbook_17530292297530/Story1)**  
+A Tableau story with 9 charts: São Paulo leads sales and credit cards take **78.34%** of payments. National finalist, SSDC 2025.
+
+## Toolbox
+
+**Modelling:** PyTorch · TensorFlow · scikit-learn · Hugging Face (IndoBERT)  
+**Analysis:** Python · SQL · pandas · NumPy · Statsmodels · NetworkX  
+**Dashboards:** Tableau · Power BI · Streamlit · matplotlib · seaborn
 
 <details>
-<summary><b>🎲 Bonus: my personal confusion matrix</b></summary>
+<summary><b>What my repos are written in</b> (updated weekly)</summary>
+<br>
+<img src="assets/languages-card.svg" width="100%" alt="Share of code across my original public repositories, by language">
+</details>
+
+<details>
+<summary><b>Bonus: my personal confusion matrix</b></summary>
 <br>
 
 |  | Predicted "quick fix" | Predicted "needs a refactor" |
@@ -63,13 +90,13 @@ epoch 2026 | Research Intern, CIRCLEST                     | loss still going do
 | **Actually quick** | 2 | 1 |
 | **Actually a refactor** | 37 | 3 |
 
-Precision on "quick fix" is 5%. I'm working on it. 🫠
+Precision on "quick fix" is 5%. I'm working on it.
 
 </details>
 
 <br>
 
 <p align="center">
-  <sub>🔎 Open to data science and analyst internships · Surabaya, Indonesia</sub><br>
-  <sub>Thanks for scrolling this far. Your visit has been logged as a positive sample ✅</sub>
+  Like what you see? <a href="mailto:jojomangiring@gmail.com"><b>Say hi</b></a> or <a href="https://jonathanmangiring.vercel.app/assets/cv/CV-Jonathan-Mangiring-Panggabean-EN.pdf"><b>grab my CV</b></a>.<br>
+  <sub>Thanks for scrolling this far. Your visit has been logged as a positive sample.</sub>
 </p>

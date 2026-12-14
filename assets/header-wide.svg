@@ -9,7 +9,7 @@
   @keyframes ring{from{transform:scale(1);opacity:.85}to{transform:scale(5);opacity:0}}
   .blink{animation:blink 1.1s steps(1) infinite}
   @keyframes blink{50%{opacity:0}}
-  @media (prefers-reduced-motion:reduce){.drift,.ring,.blink{animation:none}.tag{animation:none}.tag:first-of-type{opacity:1}}
+  @media (prefers-reduced-motion:reduce){.drift,.ring,.blink{animation:none}.tag{animation:none}.t1{opacity:1}}
 </style>
 <defs>
   <clipPath id="c"><rect width="1200" height="320" rx="14"/></clipPath>
@@ -28,10 +28,10 @@
   <rect width="1200" height="320" fill="url(#fade)"/>
   <circle class="ring" cx="1004" cy="122" r="5" fill="none" stroke="#dcc393" stroke-width="1.5"/>
   <circle cx="1004" cy="122" r="5" fill="#dcc393"/>
-  <text x="1020" y="127" fill="#f2ede4" fill-opacity=".75" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="15">you are here</text>
+  <text x="1020" y="127" text-anchor="start" fill="#f2ede4" fill-opacity=".75" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="15">you are here</text>
   <text x="64" y="112" fill="#c9a96e" font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="17">&gt; hello, world · halo, dunia<tspan class="blink"> _</tspan></text>
   <text x="62" y="180" fill="#f2ede4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="54" font-weight="600" letter-spacing="-1.2">Jonathan Mangiring Panggabean</text>
-  <text class="tag" style="animation-delay:0s" x="64" y="232" fill="#cfcac1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22">Turning data into decisions.</text><text class="tag" style="animation-delay:4s" x="64" y="232" fill="#cfcac1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22">Teaching models to read Indonesian reviews.</text><text class="tag" style="animation-delay:8s" x="64" y="232" fill="#cfcac1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22">Finding who influences whom in a network.</text>
+  <text class="tag t1" style="animation-delay:0s" x="64" y="232" fill="#cfcac1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22">Turning data into decisions.</text><text class="tag t2" style="animation-delay:4s" x="64" y="232" fill="#cfcac1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22">Teaching models to read Indonesian reviews.</text><text class="tag t3" style="animation-delay:8s" x="64" y="232" fill="#cfcac1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22">Finding who influences whom in a network.</text>
 </g>
 <rect x=".5" y=".5" width="1199" height="319" rx="14" fill="none" stroke="#c9a96e" stroke-opacity=".25"/>
 </svg>

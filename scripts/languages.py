@@ -1,4 +1,4 @@
-"""Regenerate assets/languages.svg from the languages of your own (non-fork) public repos.
+"""Regenerate assets/languages-card.svg from the languages of your own (non-fork) public repos.
 
 Run from the repo root:  python scripts/languages.py
 """
@@ -8,7 +8,7 @@ import os
 import urllib.request
 
 USER = "JonathanMangiring"
-OUT = "assets/languages.svg"
+OUT = "assets/languages-card.svg"
 SKIP = {"JonathanMangiring"}  # this profile repo itself
 
 # muted palette from the portfolio; unknown languages fall back to gray
@@ -44,36 +44,36 @@ def main():
     total = sum(totals.values())
     langs = sorted(totals.items(), key=lambda kv: -kv[1])[:6]
 
-    W, H, PAD = 1200, 210, 64
+    W, H, PAD = 800, 210, 44
     font = "'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
     mono = "ui-monospace, SFMono-Regular, Consolas, Menlo, monospace"
-    bar_w, bar_y = W - 2 * PAD, 96
+    bar_w, bar_y = W - 2 * PAD, 104
 
     parts, x = [], PAD
     for lang, n in langs:
         w = bar_w * n / total
-        parts.append(f'<rect x="{x:.1f}" y="{bar_y}" width="{max(w - 3, 2):.1f}" height="10" rx="2" '
+        parts.append(f'<rect x="{x:.1f}" y="{bar_y}" width="{max(w - 3, 2):.1f}" height="14" rx="3" '
                      f'fill="{COLORS.get(lang, FALLBACK)}"/>')
         x += w
 
-    legend, col_w = [], bar_w / 3
+    legend, col_w = [], bar_w / 2
     for i, (lang, n) in enumerate(langs):
-        lx, ly = PAD + (i % 3) * col_w, 146 + (i // 3) * 34
+        lx, ly = PAD + (i % 2) * col_w, 168 + (i // 2) * 44
         legend.append(
-            f'<circle cx="{lx + 6:.1f}" cy="{ly - 6}" r="6" fill="{COLORS.get(lang, FALLBACK)}"/>'
-            f'<text x="{lx + 22:.1f}" y="{ly}" fill="#f2ede4" font-family="{font}" font-size="20">{lang}</text>'
-            f'<text x="{lx + col_w - 40:.1f}" y="{ly}" fill="#9a9890" font-family="{mono}" font-size="18" '
+            f'<circle cx="{lx + 8:.1f}" cy="{ly - 8}" r="8" fill="{COLORS.get(lang, FALLBACK)}"/>'
+            f'<text x="{lx + 26:.1f}" y="{ly}" fill="#f2ede4" font-family="{font}" font-size="26">{lang}</text>'
+            f'<text x="{lx + col_w - 30:.1f}" y="{ly}" fill="#9a9890" font-family="{mono}" font-size="24" '
             f'text-anchor="end">{100 * n / total:.1f}%</text>')
 
     month = datetime.date.today().strftime("%b %Y")
-    rows = (len(langs) + 2) // 3
-    H = 146 + rows * 34 + 14
+    rows = (len(langs) + 1) // 2
+    H = 168 + (rows - 1) * 44 + 34
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
-<title id="t">Languages used across my public repositories</title>
+<title id="t">Share of code across my original public repositories, by language</title>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="14" fill="#101215" stroke="#c9a96e" stroke-opacity=".25"/>
-<text x="{PAD}" y="62" fill="#f2ede4" font-family="{font}" font-size="26" font-weight="600">Languages I write in</text>
-<text x="{W - PAD}" y="62" fill="#c9a96e" font-family="{mono}" font-size="16" text-anchor="end">{used} original repos · {month}</text>
-<rect x="{PAD}" y="{bar_y}" width="{bar_w}" height="10" rx="2" fill="#1b1f25"/>
+<text x="{PAD}" y="66" fill="#f2ede4" font-family="{font}" font-size="30" font-weight="600">Code by language</text>
+<text x="{W - PAD}" y="66" fill="#c9a96e" font-family="{mono}" font-size="22" text-anchor="end">{used} original repos · {month}</text>
+<rect x="{PAD}" y="{bar_y}" width="{bar_w}" height="14" rx="3" fill="#1b1f25"/>
 {''.join(parts)}
 {''.join(legend)}
 </svg>
